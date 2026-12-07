@@ -1,0 +1,15 @@
+# 公開しないファイル（元画像・作業記録・PSD）
+images/original/
+process.md
+psd/
+
+# macOS が自動で作るファイル
+.DS_Store
+
+# 環境変数ファイル（.env.example は除外しない）
+.env
+.env.*
+!.env.example
+
+# Vercel の接続情報
+.vercel/
